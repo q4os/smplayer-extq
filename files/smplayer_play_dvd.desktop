@@ -1,0 +1,29 @@
+[Desktop Entry]
+ServiceTypes=media/dvdvideo
+X-TDE-ServiceTypes=media/dvdvideo
+Actions=Play;
+Encoding=UTF-8
+X-TDE-Priority=TopLevel
+
+[Desktop Action Play]
+Name=Play DVD with SMPlayer
+Name[cs]=Přehrát DVD v SMPlayeru
+Name[de]=DVD mit SMPlayer abspielen
+Name[es]=Reproducir DVD con SMPlayer
+Name[fr]=Lire le DVD avec SMPlayer
+Name[he]=נגן DVD עם SMPlayer
+Name[hu]=DVD lejátszása az SMPlayerrel
+Name[id]=Putar DVD dengan SMPlayer
+Name[it]=Riproduci DVD con SMPlayer
+Name[ja]=SMPlayer で DVD を再生
+Name[nl]=Dvd met SMPlayer afspelen
+Name[pl]=Odtwórz DVD w SMPlayerze
+Name[pt]=Reproduzir DVD com o SMPlayer
+Name[pt_BR]=Reproduzir DVD com o SMPlayer
+Name[ru]=Воспроизвести DVD в SMPlayer
+Name[sv]=Spela dvd med SMPlayer
+Name[tr]=DVD'yi SMPlayer ile oynat
+Name[uk]=Відтворити DVD у SMPlayer
+Name[zh_CN]=用 SMPlayer 播放 DVD
+Icon=smplayer
+Exec=sh -c ': %u; exec smplayer dvd://0//dev/cdrom'

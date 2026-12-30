@@ -1,0 +1,13 @@
+#!/bin/sh
+
+set -e
+
+if [ "$1" = "configure" ] ; then
+  #Trinity: SMPlayer opens video files. All players have the same rank there, so "Enqueue in SMPlayer" or the bare
+  #mpv window took them. A copy of the SMPlayer menu entry, read by Trinity only, ranks its video types 2
+  if [ -f "/usr/share/applications/smplayer.desktop" ] && [ -d "/opt/trinity/share/applications" ] ; then
+    sed '/^MimeType=/ s#\(video/[^;]*\);#\1;2;#g' /usr/share/applications/smplayer.desktop > /opt/trinity/share/applications/smplayer.desktop || true
+  fi
+fi
+
+exit 0
